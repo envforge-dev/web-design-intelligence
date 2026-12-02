@@ -1,6 +1,7 @@
 import {readFileSync,writeFileSync,existsSync,realpathSync,statSync} from 'node:fs';
 import {dirname,resolve,relative,isAbsolute} from 'node:path';
 import {plan,render,audit,artDirection,releaseAudit,productRender,conceptReview,heroComposition} from './src/design.mjs';
+import {intake} from './src/intake.mjs';
 function localAssetResolver(page){
  const root=realpathSync(dirname(resolve(page)));
  return src=>{try{
@@ -11,9 +12,10 @@ function localAssetResolver(page){
 }
 try{
  const [command,input,direction,output]=process.argv.slice(2);
- if(!input)throw Error("Usage: node wdi.mjs plan brief.json | art brief.json | render brief.json product output.html | audit page.html | launch-audit page.html");
+ if(!input)throw Error("Usage: node wdi.mjs intake brief.json | plan brief.json | art brief.json | render brief.json product output.html | audit page.html | launch-audit page.html");
  const raw=readFileSync(input,"utf8");
- if(command==="plan")console.log(JSON.stringify(plan(JSON.parse(raw)),null,2));
+ if(command==="intake"){const result=intake(JSON.parse(raw),localAssetResolver(input));console.log(JSON.stringify(result,null,2));if(result.criticalMissing)process.exitCode=1;}
+ else if(command==="plan")console.log(JSON.stringify(plan(JSON.parse(raw)),null,2));
  else if(command==="concept-review")console.log(JSON.stringify(conceptReview(JSON.parse(raw)),null,2));
  else if(command==="art")console.log(JSON.stringify(artDirection(JSON.parse(raw)),null,2));
  else if(command==="render"){if(!output)throw Error("Choose output file");writeFileSync(output,["product","product-gallery","product-catalogue"].includes(direction)?heroComposition(JSON.parse(raw),direction):render(JSON.parse(raw),direction),{flag:"wx"});console.log(output);}

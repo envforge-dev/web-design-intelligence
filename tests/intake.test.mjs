@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,writeFileSync,rmSync,mkdirSync,symlinkSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {intake} from '../src/intake.mjs';
+const asset=(src)=>({src,alt:"Fictional fixture",credit:"Test fixture",approved:true});
+const complete={siteKind:"physical-product",name:"Fictional workshop",offer:"C2 filter",audience:"Homeowners",visitorQuestion:"Will it fit?",goal:"Request dimensions",serviceArea:"Bengaluru",contact:"mailto:fixture@fictional.invalidated",contactVerified:true,logo:asset("logo.svg"),brandColours:["#123456"],productPhotos:[asset("product.jpg")],realUsePhotos:[asset("installed.jpg")],model:"C2",specifications:[{label:"Width",value:"30 cm",source:"Fictional manual p. 2",verified:true}],clientText:["We fit under sinks."],faqs:[{question:"Does it fit?",answer:"Check width."}],customerQuestions:["How wide?"]};
+const run=(dir,brief)=>{const file=join(dir,"brief.json");writeFileSync(file,JSON.stringify(brief));return spawnSync(process.execPath,[fileURLToPath(new URL("../wdi.mjs",import.meta.url)),"intake",file],{encoding:"utf8"});};
+test("complete intake declarations and files",()=>{const dir=mkdtempSync(join(tmpdir(),"wdi-intake-"));try{for(const f of ["logo.svg","product.jpg","installed.jpg"])writeFileSync(join(dir,f),"fixture bytes; not real photographs");const r=run(dir,complete);assert.equal(r.status,0,r.stderr);assert.equal(JSON.parse(r.stdout).criticalMissing,0);}finally{rmSync(dir,{recursive:true,force:true});}});
+test("incomplete intake exits nonzero and generates detailed shots",()=>{const dir=mkdtempSync(join(tmpdir(),"wdi-intake-"));try{const r=run(dir,{siteKind:"physical-product",offer:"C2 filter"});assert.equal(r.status,1);const result=JSON.parse(r.stdout);assert.equal(result.status,"INCOMPLETE");assert.ok(result.missing.some(x=>x.field==="clientText"));assert.equal(result.shotList.length,2);for(const s of result.shotList)for(const k of ["subject","angle","scaleReference","lighting","background","numberOfImages","desktopOrientation","mobileOrientation"])assert.ok(s[k]);}finally{rmSync(dir,{recursive:true,force:true});}});
+test("unapproved photos and unverified specifications block",()=>{const result=intake({...complete,productPhotos:[{...asset("product.jpg"),approved:false}],specifications:[{label:"Width",value:"30 cm"}]},()=>true);assert.ok(result.criticalMissing>=2);});
+test("asset traversal rejected",()=>{const result=intake({...complete,logo:asset("../logo.svg")},()=>true);assert.ok(result.missing.some(x=>x.field==="logo"));});
+test("missing files and placeholder contacts block",()=>{const result=intake({...complete,contact:"mailto:hello@example.org"},()=>false);assert.ok(result.missing.some(x=>x.field==="contact"));assert.ok(result.missing.some(x=>x.field==="productPhotos[0]"));});
+test("non-product documented exception does not need product model",()=>{const result=intake({...complete,siteKind:"service",productPhotos:undefined,specifications:undefined,model:undefined,specificationsNotApplicable:"No physical model"},()=>true);assert.equal(result.criticalMissing,0);});
+test("outside symlink cannot satisfy local asset check",()=>{const dir=mkdtempSync(join(tmpdir(),"wdi-intake-"));try{mkdirSync(join(dir,"brief"));writeFileSync(join(dir,"product.jpg"),"fixture");symlinkSync(join(dir,"product.jpg"),join(dir,"brief","product.jpg"));const r=run(join(dir,"brief"),complete);assert.equal(r.status,1);assert.ok(JSON.parse(r.stdout).missing.some(x=>x.field==="productPhotos[0]"));}finally{rmSync(dir,{recursive:true,force:true});}});
