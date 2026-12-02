@@ -11,3 +11,5 @@ test("repeated composition rejected",()=>assert.ok((()=>conceptReview({...fixtur
 test("technical diagram alone is not product proof",()=>assert.ok((()=>!conceptReview({...fixture,candidates:fixture.candidates.map(x=>({...x,visualKind:"technical-diagram"}))}).results[0].eligible)()));
 const brief=JSON.parse(readFileSync(new URL("../examples/product-brief.json",import.meta.url),"utf8"));
 test("three product compositions differ and preserve strict policy",()=>{const pages=["product","product-gallery","product-catalogue"].map(x=>heroComposition(brief,x));assert.equal(new Set(pages).size,3);for(const page of pages){assert.equal(audit(page).errors,0);assert.ok(releaseAudit(page).findings.some(x=>x.code==="DRAFT_CONTENT"));}});
+
+test("product compositions do not number nonprocedural content",()=>{for(const mode of ["product","product-gallery","product-catalogue"])assert.ok(!heroComposition(brief,mode).includes('class="index"'));});

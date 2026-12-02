@@ -1,4 +1,9 @@
-# Initial validation results — 2026-12-02
+# Human-design benchmark results
+
+**NOT RUN — no blind comparisons, reviewer ratings or new screenshot evidence collected.** No claim of aesthetic improvement is supported yet. Owner must provide sample briefs and authorized assets and recruit at least five independent reviewers. Follow [PROTOCOL.md](PROTOCOL.md).
+
+## Historical validation only — 2026-12-02
+The following records describe earlier revisions, not the human-design-pass branch or its changed examples.
 
 ## Core
 Nine direct JavaScript assertions passed on the authored functions; GitHub Actions core workflow completed successfully on commit 8296f1857af2e6a48efe909120510cae56627a4c: https://github.com/envforge-dev/web-design-intelligence/actions/runs/46825465967 .

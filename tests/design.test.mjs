@@ -22,3 +22,5 @@ test("strict icon",()=>assert.ok(strictDesign("<span class=\"generic-icon\"></sp
 test("strict copy",()=>assert.ok(strictDesign("<p>Unlock your potential with seamless solutions.</p>").findings.some(x=>x.code==="GENERIC_COPY"&&x.severity==='error')));
 test('structural grid and functional icons allowed',()=>assert.equal(strictDesign('<style>.layout{display:grid;grid-template-columns:1fr 2fr}</style><button aria-label="Close"><svg></svg></button>').errors,0));
 test('strict rules integrated into audit',()=>assert.ok(audit('<span class="badge">New</span>').findings.some(x=>x.code==='PILL_BADGE')));
+
+test('generic renderer no longer inserts a default eyebrow',()=>assert.ok(plan(sample).every(x=>!render(sample,x.id).includes('class="kicker"'))));

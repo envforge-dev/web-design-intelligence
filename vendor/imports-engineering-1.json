@@ -1,0 +1,74 @@
+[
+  {
+    "repo": "obra/superpowers",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "LICENSE",
+    "dest": "vendor/superpowers/LICENSE",
+    "sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+    "license": "MIT"
+  },
+  {
+    "repo": "obra/superpowers",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/writing-plans/SKILL.md",
+    "dest": "vendor/superpowers/skills/writing-plans/SKILL.md",
+    "sha": "4cf0275d88d67aa4ef09f4bbca9970ed6ff74a00",
+    "license": "MIT"
+  },
+  {
+    "repo": "obra/superpowers",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/systematic-debugging/SKILL.md",
+    "dest": "vendor/superpowers/skills/systematic-debugging/SKILL.md",
+    "sha": "62fc752aaef59a8bbed5d305f4cadc60f8ae07ed",
+    "license": "MIT"
+  },
+  {
+    "repo": "obra/superpowers",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/test-driven-development/SKILL.md",
+    "dest": "vendor/superpowers/skills/test-driven-development/SKILL.md",
+    "sha": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+    "license": "MIT"
+  },
+  {
+    "repo": "obra/superpowers",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "dest": "vendor/superpowers/skills/verification-before-completion/SKILL.md",
+    "sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+    "license": "MIT"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "path": "LICENSE",
+    "dest": "vendor/mattpocock-skills/LICENSE",
+    "sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+    "license": "MIT"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "path": "skills/engineering/domain-modeling/SKILL.md",
+    "dest": "vendor/mattpocock-skills/skills/engineering/domain-modeling/SKILL.md",
+    "sha": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
+    "license": "MIT"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
+    "dest": "vendor/mattpocock-skills/skills/engineering/improve-codebase-architecture/SKILL.md",
+    "sha": "f1eabb568464f03ae79a3346fc1918fdde6d8285",
+    "license": "MIT"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "path": "skills/engineering/to-spec/SKILL.md",
+    "dest": "vendor/mattpocock-skills/skills/engineering/to-spec/SKILL.md",
+    "sha": "3f52599ae2a4347aee5a07432c2707518e691a7f",
+    "license": "MIT"
+  }
+]

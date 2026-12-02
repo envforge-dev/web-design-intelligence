@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "vercel-labs/web-interface-guidelines",
+    "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+    "path": "LICENSE",
+    "dest": "vendor/vercel-interface/LICENSE",
+    "sha": "b3575a3c1358eac4b9ee36a4c851872d81417760",
+    "license": "MIT"
+  },
+  {
+    "repo": "vercel-labs/web-interface-guidelines",
+    "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+    "path": "command.md",
+    "dest": "vendor/vercel-interface/command.md",
+    "sha": "3eb3a212b7b89493922ea418489d4c6f67ae8bd5",
+    "license": "MIT"
+  },
+  {
+    "repo": "RubenGlez/mobile-design",
+    "commit": "9d220f76b21e83ae9a48f0adaf64842d08fac56e",
+    "path": "LICENSE",
+    "dest": "vendor/mobile-design/LICENSE",
+    "sha": "cedc7c840faf3173bc994a2566cfeb90829541d7",
+    "license": "MIT"
+  },
+  {
+    "repo": "RubenGlez/mobile-design",
+    "commit": "9d220f76b21e83ae9a48f0adaf64842d08fac56e",
+    "path": "SKILL.md",
+    "dest": "vendor/mobile-design/SKILL.md",
+    "sha": "986ccf96ee9dcd381ed4c953bf552169dfbcb577",
+    "license": "MIT"
+  },
+  {
+    "repo": "AsadSumbul/mobile-responsive",
+    "commit": "47a9124b78349d562f6da6f4dcd72513c90a11ec",
+    "path": "LICENSE",
+    "dest": "vendor/mobile-responsive/LICENSE",
+    "sha": "5cc6bf45f9f5b988f8c4ce2dc18714069147b94f",
+    "license": "MIT"
+  },
+  {
+    "repo": "AsadSumbul/mobile-responsive",
+    "commit": "47a9124b78349d562f6da6f4dcd72513c90a11ec",
+    "path": "SKILL.md",
+    "dest": "vendor/mobile-responsive/SKILL.md",
+    "sha": "1ad04ecc945f21bb9d0c3b3c3c22d144abe0d752",
+    "license": "MIT"
+  }
+]

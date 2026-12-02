@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {existsSync,readFileSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {route,stages,evidenceGate,criticalChecks} from '../src/engineering.mjs';
+test('routes are local and cannot execute upstream',()=>{for(const s of stages){const r=route(s);assert.equal(r.execute,false);assert.equal(r.policy,'SKILL.md');for(const p of r.references){assert.ok(p.startsWith('vendor/')&&!p.includes('..'));assert.ok(existsSync(new URL('../'+p,import.meta.url)),p);}}});
+test('rejects unknown and prototype keys',()=>{for(const k of ['constructor','__proto__','../../etc/passwd','unknown',null])assert.throws(()=>route(k));});
+test('routes return fresh arrays',()=>{route('design').references.length=0;assert.ok(route('design').references.length);});
+test('all six sources represented',()=>{const all=stages.flatMap(s=>route(s).references);for(const slug of ['superpowers','mattpocock-skills','ecc','awesome-llm-apps','addy-agent-skills','taste-skill'])assert.ok(all.some(p=>p.startsWith('vendor/'+slug+'/')));});
+test('empty evidence blocked',()=>{const g=evidenceGate({checks:[]});assert.equal(g.status,'BLOCKED');assert.deepEqual(g.blockers,criticalChecks);});
+test('manual browser review remains blocked',()=>{assert.ok(evidenceGate({checks:[{id:'browser-mobile',status:'CHECKED_MANUALLY',evidence:'source only'}]}).blockers.includes('browser-mobile'));});
+test('failed and not run block delivery',()=>{const g=evidenceGate({checks:[{id:'security',status:'FAILED',evidence:'missing validation'},{id:'performance',status:'NOT_RUN',evidence:'no browser'}]});assert.ok(g.blockers.includes('security'));assert.ok(g.blockers.includes('performance'));});
+test('invalid evidence rejected',()=>{const c={id:'intake',status:'PASS',evidence:'brief reviewed'};for(const checks of [[c,c],[{...c,evidence:' '}],[{...c,status:'GOOD'}],[{...c,id:'fake'}]])assert.throws(()=>evidenceGate({checks}));});
+test('complete records are not production readiness',()=>{const g=evidenceGate({checks:criticalChecks.map(id=>({id,status:'PASS',evidence:'fixture only'}))});assert.equal(g.status,'EVIDENCE_RECORDED');assert.match(g.scope,/not independently verified/);});
+test('CLI route and blocked gate',()=>{const p=spawnSync(process.execPath,['wdi.mjs','route','browser'],{encoding:'utf8'});assert.equal(p.status,0,p.stderr);assert.equal(JSON.parse(p.stdout).execute,false);const g=spawnSync(process.execPath,['wdi.mjs','gate','examples/evidence-incomplete.json'],{encoding:'utf8'});assert.equal(g.status,1);assert.equal(JSON.parse(g.stdout).status,'BLOCKED');});
+test('manifests pin sources and licence files',()=>{const m=[1,2,3].flatMap(n=>JSON.parse(readFileSync(new URL('../vendor/imports-engineering-'+n+'.json',import.meta.url),'utf8')));assert.equal(m.length,26);for(const r of m){assert.match(r.commit,/^[0-9a-f]{40}$/);assert.match(r.sha,/^[0-9a-f]{40}$/);assert.ok(existsSync(new URL('../'+r.dest,import.meta.url)));assert.ok(m.some(x=>x.repo===r.repo&&x.path==='LICENSE'));}});
