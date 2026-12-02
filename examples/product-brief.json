@@ -1,0 +1,23 @@
+{
+  "name": "Clearbench Equipment",
+  "offer": "Water filtration equipment for home kitchens",
+  "audience": "For households comparing under-counter filtration equipment.",
+  "goal": "Discuss installation",
+  "contact": "mailto:contact@example.org",
+  "sections": [
+    {
+      "title": "Installation",
+      "body": "Discuss available space and water supply with the installer."
+    },
+    {
+      "title": "Maintenance",
+      "body": "Ask for the maintenance schedule for your selected model."
+    }
+  ],
+  "specifications": [
+    {
+      "label": "Installation type",
+      "value": "Confirm with supplier"
+    }
+  ]
+}

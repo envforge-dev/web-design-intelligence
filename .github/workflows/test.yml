@@ -14,3 +14,12 @@ jobs:
       - run: node wdi.mjs plan examples/brief.json
       - run: node wdi.mjs render examples/brief.json editorial /tmp/wdi-preview.html
       - run: node wdi.mjs audit /tmp/wdi-preview.html
+      - run: node wdi.mjs art examples/product-brief.json
+      - run: node wdi.mjs render examples/product-brief.json product /tmp/wdi-product.html
+      - run: node wdi.mjs audit /tmp/wdi-product.html
+      - name: Incomplete product preview must not pass launch
+        run: |
+          set +e
+          node wdi.mjs launch-audit /tmp/wdi-product.html
+          status=$?
+          test "$status" -eq 1

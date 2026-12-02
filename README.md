@@ -1,4 +1,4 @@
-# Web Design Intelligence v0.3.0
+# Web Design Intelligence v0.4.0
 
 A provider-neutral design workflow and executable static prototype engine for websites that feel deliberately designed. Share this repository link and your business document with an assistant that can read both. No special prompt is required by the intended workflow, but host capabilities differ.
 
@@ -13,6 +13,11 @@ Default to the following explicit restrictions for new builds and redesigns, unl
 - No decorative grid/dot backgrounds.
 - No generic AI-style copy, fabricated facts, fake testimonials, invented metrics or placeholder claims. Prefer actual client-provided text, or concise factual copy grounded in verified brief details, marked for client approval when newly drafted. No claim that an automated tool can determine AI authorship.
 Run the strict audit before delivery; known matched patterns are blocking errors. Inspect the real rendered site at mobile and desktop widths for patterns the static scanner cannot see. External stylesheets, CSS variables, runtime markup, visually disguised cards, relevance of icons and copy provenance need manual/browser inspection. Never claim guaranteed visual compliance solely from a passing static check. Preserve functional behavior, accessibility and existing content on redesign.
+
+## Positive design and launch quality (v0.4)
+A clean audit is the floor, not the creative goal. Identify the subject's visual language before laying out sections. Use `node wdi.mjs art brief.json` for six industry starting points (product, corporate, hospitality, portfolio, education, retail); override explicitly when appropriate. Develop three genuinely distinct compositions and compare how they communicate the actual offer. Prefer one strong subject-specific visual, clear type hierarchy, content-led section sequence, asymmetric or full-width compositions where justified, and relevant real photography. Do not apply serif headlines or split sections universally. See references/ART-DIRECTION.md.
+For physical products, use `node wdi.mjs render brief.json product preview.html` as one technical product-layout prototype. Include a client-approved primaryImage object with relative src, alt and credit and optional verified specifications (label/value pairs). Without real imagery, the preview visibly says it is missing; never invent product renders or pass off a stock image as the actual product. Verify claims against model-specific documentation, not vague safety/health assurances. Keep draft copy visibly marked in previews only and get approval before launch.
+Before delivery, run `node wdi.mjs launch-audit page.html` to check local image references, placeholder contacts, visible draft text and mailto forms. Use the browser checker across five widths; inspect real screenshots and confirm missing assets, footer navigation, sticky headers, menus, focus, and actual form delivery. Do not submit forms to real services during an unauthorized test. Browser and static reports are not proof of quality or production readiness. See references/ART-DIRECTION.md and references/LAUNCH-QUALITY.md.
 
 ## Run locally
 Requires Node 20+; core uses only built-in modules, no paid API or package install.

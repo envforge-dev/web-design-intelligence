@@ -68,3 +68,244 @@ function strictDesign(html) {
 function audit(html){if(typeof html!=="string"||html.length>2000000)throw Error("Expected HTML text up to 2 MB");const findings=[];const add=(code,severity,detail)=>findings.push({code,severity,detail});const count=r=>(html.match(r)||[]).length;if(!/<html\b[^>]*\blang\s*=/i.test(html))add("LANG","error","Document language absent");if(!/<meta\b[^>]*name=["']viewport["']/i.test(html))add("VIEWPORT","error","Viewport meta not detected");if(count(/<h1(?:\s|>)/gi)!==1)add("H1","warning","Expected one primary heading for this landing-page audit");if(!/<main\b/i.test(html))add("MAIN","warning","Main landmark absent");if(!/<title>[^<]+<\/title>/i.test(html))add("TITLE","error","Title absent or empty");if(count(/<img\b(?![^>]*\balt\s*=)[^>]*>/gi))add("ALT","error","At least one image lacks an alt attribute");if(/href\s*=\s*["']\s*(?:#|javascript:[^"']*)["']/i.test(html))add("LINK","warning","Placeholder or script link");if(count(/(?:linear|radial)-gradient\s*\(/gi)>3)add("GRADIENT_DENSITY","review","Multiple gradients: check whether decorative effects serve the content");if(count(/backdrop-filter\s*:/gi)>2)add("BLUR_DENSITY","review","Repeated blur: review hierarchy and performance");if(/(?:unlock your potential|revolutionize your workflow|seamless solutions)/i.test(html))add("GENERIC_COPY","review","Generic marketing language: substantiate the offer");if(!/prefers-reduced-motion/i.test(html)&&/(?:animation|transition)\s*:/i.test(html))add("MOTION","warning","Motion present; reduced-motion handling not detected");const strict=strictDesign(html);findings.push(...strict.findings);return {findings,errors:findings.filter(x=>x.severity==="error").length,manualChecks:strict.manualChecks,scope:"Heuristic static HTML scan with strict anti-generic policy; not DOM, accessibility certification, performance or aesthetic evaluation."};}
 
 export { themes, contrast, validate, plan, render, audit, strictDesign };
+
+const industries = {
+  "product": {
+    "terms": [
+      "purifier",
+      "purification",
+      "appliance",
+      "equipment",
+      "hardware",
+      "manufactur",
+      "product",
+      "filtration"
+    ],
+    "hero": "Product in use at honest scale",
+    "proof": "Verified specifications, installation requirements and service coverage",
+    "sequence": [
+      "product",
+      "mechanism",
+      "specifications",
+      "installation",
+      "service",
+      "contact"
+    ],
+    "font": "system-ui, sans-serif",
+    "palette": [
+      "#f2f6f7",
+      "#112d3b",
+      "#075675"
+    ],
+    "alternatives": [
+      "Object-led technical gallery",
+      "Full-width installation photograph",
+      "Annotated mechanism and specification sheet"
+    ]
+  },
+  "corporate": {
+    "terms": [
+      "enterprise",
+      "consulting",
+      "software",
+      "agency",
+      "business",
+      "technology",
+      "services"
+    ],
+    "hero": "Concrete outcome or actual project",
+    "proof": "Documented projects, capabilities and delivery process",
+    "sequence": [
+      "offer",
+      "capabilities",
+      "work",
+      "process",
+      "contact"
+    ],
+    "font": "system-ui, sans-serif",
+    "palette": [
+      "#f4f5f6",
+      "#172533",
+      "#214b77"
+    ],
+    "alternatives": [
+      "Editorial business brief",
+      "Case-study-led composition",
+      "Service directory with strong type hierarchy"
+    ]
+  },
+  "hospitality": {
+    "terms": [
+      "restaurant",
+      "hotel",
+      "cafe",
+      "hospitality",
+      "food",
+      "travel"
+    ],
+    "hero": "Real venue, dish or guest experience",
+    "proof": "Actual menu, hours, location and booking details",
+    "sequence": [
+      "venue",
+      "experience",
+      "menu",
+      "location",
+      "booking"
+    ],
+    "font": "Georgia, serif",
+    "palette": [
+      "#f8f3e8",
+      "#302b24",
+      "#75452c"
+    ],
+    "alternatives": [
+      "Full-width venue photography",
+      "Menu-led editorial spread",
+      "Destination itinerary"
+    ]
+  },
+  "portfolio": {
+    "terms": [
+      "portfolio",
+      "architect",
+      "studio",
+      "designer",
+      "artist",
+      "gallery"
+    ],
+    "hero": "Actual selected work",
+    "proof": "Project context, role and deliverables",
+    "sequence": [
+      "work",
+      "selected-projects",
+      "approach",
+      "about",
+      "contact"
+    ],
+    "font": "Georgia, serif",
+    "palette": [
+      "#f6f3ee",
+      "#272624",
+      "#454d36"
+    ],
+    "alternatives": [
+      "Asymmetric work index",
+      "Full-bleed project narrative",
+      "Typographic catalogue"
+    ]
+  },
+  "education": {
+    "terms": [
+      "education",
+      "school",
+      "learn",
+      "course",
+      "training",
+      "college"
+    ],
+    "hero": "Real learning experience and outcome",
+    "proof": "Curriculum, prerequisites and verified instructor details",
+    "sequence": [
+      "outcomes",
+      "curriculum",
+      "learning",
+      "requirements",
+      "enrolment"
+    ],
+    "font": "system-ui, sans-serif",
+    "palette": [
+      "#f5f6ef",
+      "#222b24",
+      "#365b3c"
+    ],
+    "alternatives": [
+      "Curriculum-first syllabus",
+      "Learning journey",
+      "Editorial resource index"
+    ]
+  },
+  "retail": {
+    "terms": [
+      "retail",
+      "shop",
+      "fashion",
+      "commerce",
+      "store",
+      "collection"
+    ],
+    "hero": "Real merchandise photography",
+    "proof": "Price, availability, materials and returns",
+    "sequence": [
+      "collection",
+      "products",
+      "details",
+      "delivery",
+      "purchase"
+    ],
+    "font": "system-ui, sans-serif",
+    "palette": [
+      "#fff9f1",
+      "#27231f",
+      "#893f2d"
+    ],
+    "alternatives": [
+      "Campaign photography",
+      "Catalogue with open rows",
+      "Product comparison and details"
+    ]
+  }
+};
+
+function artDirection(brief){
+ if(!brief||typeof brief!=="object"||Array.isArray(brief)||typeof brief.offer!=="string"||!brief.offer.trim())throw Error("Provide a non-empty offer");
+ const words=[brief.offer,brief.audience,brief.name].filter(v=>typeof v==="string").join(" ").toLowerCase();
+ if(brief.industry!==undefined&&!Object.hasOwn(industries,brief.industry))throw Error("Unknown industry");
+ const ranking=Object.entries(industries).map(([id,p])=>({id,score:p.terms.filter(t=>words.includes(t)).length})).sort((a,b)=>b.score-a.score);
+ const id=brief.industry??(ranking[0].score?ranking[0].id:null);
+ if(!id)return {industry:null,needsDirection:true,reason:"No matching industry; develop subject-specific direction with the user or AI, not a generic preset."};
+ const p=industries[id];return {industry:id,fitSignals:ranking.find(r=>r.id===id).score,hero:p.hero,proof:p.proof,sequence:p.sequence,font:p.font,palette:p.palette,directions:p.alternatives.map((title,i)=>({id:`${id}-${i+1}`,title})),assets:[{role:"primary",description:p.hero,requiredForLaunch:true},{role:"supporting",description:p.proof,requiredForLaunch:false}],checks:["Use approved factual copy","Verify image source, usage rights and actual subject","Do not invent product specs, claims, metrics or testimonials","Compare actual screenshots before selecting direction"],scope:"Original heuristic art-direction starting point; not a generated visual or evidence of quality."};
+}
+
+function releaseAudit(html, assetExists){
+ if(typeof html!=="string"||html.length>2e6)throw Error("Invalid HTML");
+ const findings=[];const add=(code,detail,severity="error")=>findings.push({code,detail,severity});
+ const markup=html.replace(/<!--[\s\S]*?-->/g,"").replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,"").replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,"");
+ const attr=(s,n)=>{const m=s.match(new RegExp("(?:^|\\s)"+n+"\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)'|([^\\s>]+))","i"));return m?(m[1]??m[2]??m[3]):null;};
+ const images=[...markup.matchAll(/<img\b[^>]*>/gi)];
+ for(const [tag] of images){
+  const src=attr(tag,"src");
+  if(!src){add("IMAGE_SOURCE","Image without a source");continue;}
+  if(/^data:image\//i.test(src))continue;
+  if(/^(?:https?:|\/\/)/i.test(src)){add("REMOTE_ASSET_REVIEW","Remote image must be verified in an authorized browser","review");continue;}
+  if(/^[a-z][a-z0-9+.-]*:/i.test(src)){add("IMAGE_SCHEME","Unsupported image URL");continue;}
+  if(typeof assetExists!=="function"){add("ASSET_NOT_CHECKED","Local image existence not checked","review");continue;}
+  if(!assetExists(src))add("MISSING_IMAGE","Local image unavailable: "+src);
+ }
+ if(/\b(?:draft copy|prototype note|draft website|pending client approval|for client approval|placeholder (?:number|address)|replace before launch|connect a booking endpoint)\b/i.test(markup))add("DRAFT_CONTENT","Visible draft or placeholder text requires approval or removal");
+ if(/(?:mailto:|@)[^"'<> \s]*\.example\b|@example\.(?:com|org|net)\b|tel:\+?1555\d+/i.test(markup))add("PLACEHOLDER_CONTACT","Placeholder email or telephone");
+ if(/<form\b/i.test(markup)){
+  if(/mailto:/i.test(html))add("MAILTO_FORM_REVIEW","Form may only open an email client; verify actual delivery before launch");
+  if([...markup.matchAll(/<form\b[^>]*>/gi)].some(([tag])=>!attr(tag,"action")))add("FORM_ENDPOINT_REVIEW","Form has no declared action; verify actual JavaScript/API submission, error states and delivery","review");
+ }
+ if(/\b(?:removes?|blocks?|eliminates?|returns?|reduces?)\b[^.!?<]{0,130}\b(?:lead|heavy metals|chlorine|calcium|magnesium|contaminants|impurities|bacteria|viruses|minerals|dissolved solids)\b/i.test(markup))add("PRODUCT_CLAIM_REVIEW","Performance or health claim needs model-specific evidence and client approval","review");
+ if(/\b(?:your nose already knows|safe by law in most places)\b/i.test(markup))add("WATER_SAFETY_REVIEW","Do not imply smell proves water safety or make unsupported regional safety statements","review");
+ if(!/<a\b[^>]*href=["']#[^"']+["'][^>]*>\s*skip\b/i.test(markup))add("SKIP_LINK_REVIEW","Check accessible skip navigation","review");
+ return {findings,errors:findings.filter(x=>x.severity==="error").length,scope:"Launch-oriented HTML heuristics; local asset existence only when resolver supplied. Browser and human checks still required."};
+}
+
+function productRender(brief){
+ if(!brief||typeof brief!=="object")throw Error("Missing brief");
+ for(const k of ["name","offer","audience","goal","contact"])if(typeof brief[k]!=="string"||!brief[k].trim()||brief[k].length>400)throw Error("Missing or invalid "+k);
+ if(!/^mailto:[^\s@]+@[^\s@]+$/.test(brief.contact)&&!/^https:\/\/[a-z0-9.-]+(?::\d+)?(?:\/[^\s]*)?$/i.test(brief.contact))throw Error("Invalid contact");
+ if(!Array.isArray(brief.sections)||brief.sections.length<1||brief.sections.length>8||brief.sections.some(s=>!s||typeof s.title!=="string"||!s.title.trim()||s.title.length>120||typeof s.body!=="string"||!s.body.trim()||s.body.length>1200))throw Error("Supply 1–8 valid sections");
+ if(!Array.isArray(brief.specifications??[])||(brief.specifications??[]).length>16||(brief.specifications??[]).some(s=>!s||typeof s.label!=="string"||typeof s.value!=="string"||!s.label.trim()||!s.value.trim()||s.label.length>120||s.value.length>400))throw Error("Invalid specifications");
+ const escape=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const image=brief.primaryImage;
+ if(image&&(!/^(?:[a-z0-9_-]+\/)*[a-z0-9_.-]+\.(?:png|jpe?g|webp|avif|gif)$/i.test(image.src??"")||typeof image.alt!=="string"||!image.alt.trim()||typeof image.credit!=="string"||!image.credit.trim()))throw Error("Primary image requires a safe relative path, meaningful alt and provenance credit");
+ const visual=image?`<figure><img src="${escape(image.src)}" alt="${escape(image.alt)}" width="1200" height="900"><figcaption>${escape(image.credit)}</figcaption></figure>`:`<div class="asset-note"><p>Product photograph not supplied. Add approved photography before launch.</p></div>`;
+ const specs=(brief.specifications??[]).map(s=>`<div><dt>${escape(s.label)}</dt><dd>${escape(s.value)}</dd></div>`).join("");
+ return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(brief.name)} — ${escape(brief.offer)}</title><meta name="description" content="${escape(brief.offer)}"><style>
+ :root{--paper:#f2f6f7;--ink:#112d3b;--accent:#075675;--line:#a9bac2}*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{max-width:1260px;margin:auto;padding-inline:clamp(20px,5vw,64px)}header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{padding-block:8px}h1,h2,h3{line-height:1.12;letter-spacing:-.035em;overflow-wrap:anywhere}h1{font-size:clamp(2.5rem,5vw,5rem);max-width:15ch;margin:18px 0}h2{font-size:clamp(1.8rem,3vw,3rem);margin:0 0 24px}h3{font-size:1.2rem;margin:0}p{max-width:65ch}.hero{padding-block:clamp(40px,7vw,88px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,5vw,72px);align-items:center}.cta{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;background:var(--accent);color:white;text-decoration:none}.cta:focus-visible{outline-offset:5px}figure{margin:0}img{width:100%;height:auto;object-fit:contain}figcaption{font-size:.8rem}.asset-note{min-height:220px;border-block:1px solid var(--line);display:flex;align-items:center;padding:24px}.details{padding-block:56px;border-top:1px solid var(--line)}.detail-row{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,2fr);gap:24px;padding:24px 0;border-top:1px solid var(--line)}.detail-row p{margin:0}.index{font-variant-numeric:tabular-nums;color:var(--accent)}dl{margin:0}dl div{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:14px 0;border-bottom:1px solid var(--line)}dt{font-weight:650}dd{margin:0}.contact{background:var(--ink);color:white;padding-block:56px}.contact .cta{background:white;color:var(--ink)}.contact a:focus-visible{outline-color:white}footer{padding-block:24px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:white;padding:12px;z-index:3}@media(max-width:760px){.hero{grid-template-columns:1fr}.detail-row{grid-template-columns:36px 1fr;gap:12px}.detail-row p{grid-column:2}nav{gap:14px}dl div{grid-template-columns:1fr;gap:4px}}</style></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><strong>${escape(brief.name)}</strong><nav aria-label="Primary"><a href="#details">Details</a>${specs?'<a href="#specifications">Specifications</a>':""}<a href="#contact">Contact</a></nav></div></header><main id="main"><section class="wrap hero"><div><h1>${escape(brief.offer)}</h1><p>${escape(brief.audience)}</p><a class="cta" href="#contact">${escape(brief.goal)}</a></div>${visual}</section><section class="wrap details" id="details"><h2>Product details</h2>${brief.sections.map((s,i)=>`<article class="detail-row"><span class="index">${String(i+1).padStart(2,"0")}</span><h3>${escape(s.title)}</h3><p>${escape(s.body)}</p></article>`).join("")}</section>${specs?`<section class="wrap details" id="specifications"><h2>Specifications</h2><dl>${specs}</dl></section>`:""}<section class="contact" id="contact"><div class="wrap"><h2>Contact ${escape(brief.name)}</h2><a class="cta" href="${escape(brief.contact)}">${escape(brief.goal)}</a></div></section></main><footer class="wrap">${escape(brief.name)}</footer></body></html>`;
+}
+
+export { artDirection, releaseAudit, productRender };

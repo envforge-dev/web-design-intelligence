@@ -2,7 +2,7 @@
 name: web-design-intelligence
 description: Design or improve websites from a business brief, existing site or source code; use original art direction, executable layout prototypes and real visual verification.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Web Design Intelligence
@@ -23,6 +23,11 @@ Run the strict audit before delivery; known matched patterns are blocking errors
 
 ## Licensed upstream design references
 Consult [the reference routing guide](references/UPSTREAM-ROUTING.md) when local repository access is available. Hallmark, Huashu Design, Anthropic frontend-design, Claude frontend-stack, Impeccable and Figma reference materials are available under vendor/. Use only relevant documents as references; the clean-design profile and explicit user constraints take precedence. No upstream installation or automatic execution. If the host can only read this single page, proceed with the original WDI workflow and disclose unavailable references.
+
+## Positive design and launch quality (v0.4)
+A clean audit is the floor, not the creative goal. Identify the subject's visual language before laying out sections. Use `node wdi.mjs art brief.json` for six industry starting points (product, corporate, hospitality, portfolio, education, retail); override explicitly when appropriate. Develop three genuinely distinct compositions and compare how they communicate the actual offer. Prefer one strong subject-specific visual, clear type hierarchy, content-led section sequence, asymmetric or full-width compositions where justified, and relevant real photography. Do not apply serif headlines or split sections universally. See references/ART-DIRECTION.md.
+For physical products, use `node wdi.mjs render brief.json product preview.html` as one technical product-layout prototype. Include a client-approved primaryImage object with relative src, alt and credit and optional verified specifications (label/value pairs). Without real imagery, the preview visibly says it is missing; never invent product renders or pass off a stock image as the actual product. Verify claims against model-specific documentation, not vague safety/health assurances. Keep draft copy visibly marked in previews only and get approval before launch.
+Before delivery, run `node wdi.mjs launch-audit page.html` to check local image references, placeholder contacts, visible draft text and mailto forms. Use the browser checker across five widths; inspect real screenshots and confirm missing assets, footer navigation, sticky headers, menus, focus, and actual form delivery. Do not submit forms to real services during an unauthorized test. Browser and static reports are not proof of quality or production readiness. See references/ART-DIRECTION.md and references/LAUNCH-QUALITY.md.
 
 ## Workflow
 1. Develop three contrasting art directions based on subject matter, content hierarchy and audience. Explicitly justify composition, typography, palette, imagery and interaction. Avoid repeating one aesthetic across industries. Reference professional work without copying brands or assets.
