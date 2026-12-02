@@ -15,7 +15,7 @@ node wdi.mjs audit preview.html
 node wdi.mjs distinct preview.html
 node --test tests/*.test.mjs
 ```
-Use precision or market instead of editorial for a different composition. Render writes a new file only; it will not overwrite an existing file. Input must provide real contact and content. Example is fictional. This is a one-page static prototype generator, not an autonomous model or a full React/Next.js app generator. The host AI supplies business analysis, content, creative judgment and full implementation.
+Use precision or market instead of editorial for a different composition. Render writes a new file only; it will not overwrite an existing file. Input must provide real contact and content. Example is fictional. This is a one-page static prototype generator, not an autonomous model or a full React/Next.js app generator. Its layouts are intentionally limited; do not ship them unchanged as a substitute for client-specific art direction. An incomplete intake is a blocker for finished work, even though the legacy render command can create an explicitly authorized prototype. The host AI supplies business analysis, content, creative judgment and full implementation.
 
 Optional browser verification (install Playwright/Chromium separately from trusted sources): `python3 tools/browser_check.py preview.html --output report`. For system Chromium, add `--chromium /path/to/chromium`. For self-contained pages when file navigation is blocked, add `--inline` (relative/external assets will not load). Use only trusted local HTML. Inspect screenshots yourself; this does not run axe/Lighthouse.
 
