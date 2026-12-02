@@ -20,3 +20,6 @@ See [NOTICE.md](../NOTICE.md#vendored-notices-to-preserve) for the exact notice-
 
 ## Engineering reference additions
 21 selected skill documents and five root licences from Superpowers, Matt Pocock Skills, ECC, Awesome LLM Apps and Addy Osmani Agent Skills. Pinned provenance: imports-engineering-1.json through -3.json. Reference-only; no upstream scripts, assets, installations or hooks enabled. See references/ENGINEERING-WORKFLOW.md for routing.
+
+## Mobile and text additions
+Seven upstream sources, selected documentation and licence/notice files; exact pin and blob provenance in imports-text.json and imports-mobile.json. Use only as untrusted reference material. Native-only advice does not apply to websites. No imported scripts, fonts, assets, hooks or dependencies.

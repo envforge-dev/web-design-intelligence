@@ -1,5 +1,7 @@
 // Original WDI routing and evidence bookkeeping; never executes upstream text.
 const routes = {
+  "mobile": ["vendor/vercel-interface/command.md","vendor/mobile-design/SKILL.md","vendor/mobile-responsive/SKILL.md"],
+  "typography": ["vendor/web-typography/SKILL.md"],
   "plan": [
     "vendor/superpowers/skills/writing-plans/SKILL.md",
     "vendor/mattpocock-skills/skills/engineering/to-spec/SKILL.md",
@@ -12,6 +14,10 @@ const routes = {
     "vendor/taste-skill/skills/taste-skill/references/photos.md"
   ],
   "copy": [
+    "vendor/marketing-skills/skills/copywriting/SKILL.md",
+    "vendor/marketing-skills/skills/copy-editing/SKILL.md",
+    "vendor/humanizer/SKILL.md",
+    "vendor/stop-slop/SKILL.md",
     "vendor/awesome-llm-apps/agent_skills/first-reader/SKILL.md",
     "vendor/taste-skill/skills/taste-skill/references/copy.md"
   ],
@@ -35,6 +41,7 @@ const routes = {
     "vendor/addy-agent-skills/skills/performance-optimization/SKILL.md"
   ],
   "seo": [
+    "vendor/marketing-skills/skills/seo-audit/SKILL.md",
     "vendor/ecc/skills/seo/SKILL.md"
   ],
   "security": [

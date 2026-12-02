@@ -29,3 +29,6 @@ jobs:
       - run: node wdi.mjs concept-review examples/concepts.json
       - run: node wdi.mjs render examples/product-brief.json product-gallery /tmp/wdi-gallery.html
       - run: node wdi.mjs audit /tmp/wdi-gallery.html
+      - run: python3 -m py_compile tools/browser_check.py
+      - run: node wdi.mjs typography examples/typography.json
+      - run: node wdi.mjs copy-audit examples/product.html

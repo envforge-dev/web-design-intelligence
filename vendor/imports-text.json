@@ -1,0 +1,98 @@
+[
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "path": "LICENSE",
+    "dest": "vendor/marketing-skills/LICENSE",
+    "sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+    "license": "MIT"
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "path": "skills/copywriting/SKILL.md",
+    "dest": "vendor/marketing-skills/skills/copywriting/SKILL.md",
+    "sha": "d70d0b8855f2dc1ed06b9d72a373cdc448ed4e8e",
+    "license": "MIT"
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "path": "skills/copy-editing/SKILL.md",
+    "dest": "vendor/marketing-skills/skills/copy-editing/SKILL.md",
+    "sha": "2065709be9c2571fc34ad79a0f453fb040d8c1c0",
+    "license": "MIT"
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "path": "skills/seo-audit/SKILL.md",
+    "dest": "vendor/marketing-skills/skills/seo-audit/SKILL.md",
+    "sha": "8e969c81b41f5ebc820de2ecd51a7c8ab85847c0",
+    "license": "MIT"
+  },
+  {
+    "repo": "blader/humanizer",
+    "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+    "path": "LICENSE",
+    "dest": "vendor/humanizer/LICENSE",
+    "sha": "625297fb778f32eb39d3a5b97e3e3b611b7304d6",
+    "license": "MIT"
+  },
+  {
+    "repo": "blader/humanizer",
+    "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+    "path": "SKILL.md",
+    "dest": "vendor/humanizer/SKILL.md",
+    "sha": "bc51a89764e96c0178c707a2a7158d8dca4e6920",
+    "license": "MIT"
+  },
+  {
+    "repo": "hardikpandya/stop-slop",
+    "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
+    "path": "LICENSE",
+    "dest": "vendor/stop-slop/LICENSE",
+    "sha": "e0ede9b66618724f59a1bad9ef1681db43d0334c",
+    "license": "MIT"
+  },
+  {
+    "repo": "hardikpandya/stop-slop",
+    "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
+    "path": "SKILL.md",
+    "dest": "vendor/stop-slop/SKILL.md",
+    "sha": "83f2032fde406e97492ec48ee05ebe46f6403109",
+    "license": "MIT"
+  },
+  {
+    "repo": "simongonzalezdc/web-typography-skill",
+    "commit": "37d817f88d60f8f99768e47b63d112e21dd8ab3d",
+    "path": "LICENSE",
+    "dest": "vendor/web-typography/LICENSE",
+    "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "license": "Apache-2.0"
+  },
+  {
+    "repo": "simongonzalezdc/web-typography-skill",
+    "commit": "37d817f88d60f8f99768e47b63d112e21dd8ab3d",
+    "path": "SKILL.md",
+    "dest": "vendor/web-typography/SKILL.md",
+    "sha": "832b19d8d6a77a0e91450eb6ba45013c5210545c",
+    "license": "Apache-2.0"
+  },
+  {
+    "repo": "simongonzalezdc/web-typography-skill",
+    "commit": "37d817f88d60f8f99768e47b63d112e21dd8ab3d",
+    "path": "NOTICE",
+    "dest": "vendor/web-typography/NOTICE",
+    "sha": "95a2ee5d08dbc8769196eeae2c436e1d2fdee822",
+    "license": "Apache-2.0"
+  },
+  {
+    "repo": "simongonzalezdc/web-typography-skill",
+    "commit": "37d817f88d60f8f99768e47b63d112e21dd8ab3d",
+    "path": "LICENSE-REVIEW.md",
+    "dest": "vendor/web-typography/LICENSE-REVIEW.md",
+    "sha": "fd7d28778533f2cb8f40bfa34c339385340d2ce9",
+    "license": "Apache-2.0"
+  }
+]

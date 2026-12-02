@@ -33,3 +33,16 @@ Preserve vendor/imports-engineering-1.json through -3.json and the following ori
 - `vendor/ecc/LICENSE` (MIT)
 - `vendor/awesome-llm-apps/LICENSE` (Apache-2.0)
 - `vendor/addy-agent-skills/LICENSE` (MIT)
+
+## Mobile and text reference notices
+Preserve vendor/imports-text.json and vendor/imports-mobile.json plus:
+- `vendor/marketing-skills/LICENSE`
+- `vendor/humanizer/LICENSE`
+- `vendor/stop-slop/LICENSE`
+- `vendor/web-typography/LICENSE`
+- `vendor/vercel-interface/LICENSE`
+- `vendor/mobile-design/LICENSE`
+- `vendor/mobile-responsive/LICENSE`
+- `vendor/web-typography/NOTICE`
+- `vendor/web-typography/LICENSE-REVIEW.md`
+Only selected documents; no font, image, executable dependency or bundled plugin. Original WDI licence pending.

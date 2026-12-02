@@ -31,3 +31,6 @@ Selected upstream documentation imported with applicable licenses; no upstream e
 
 ## Engineering intelligence addition
 21 selected skill documents from five additional upstream projects are pinned locally. Run `node wdi.mjs route browser` (or plan, design, copy, implement, debug, accessibility, performance, seo, security, review, launch). Run `node wdi.mjs gate examples/evidence-incomplete.json` for an intentionally blocked report. See [Engineering workflow](references/ENGINEERING-WORKFLOW.md). No upstream executable tools or installations are bundled. Evidence recording is not independent verification.
+
+## Mobile and text intelligence
+See [Mobile and text workflow](references/MOBILE-TEXT.md). New commands: `node wdi.mjs route mobile`, `node wdi.mjs route typography`, `node wdi.mjs copy-audit page.html`, `node wdi.mjs mobile-audit page.html`, `node wdi.mjs typography examples/typography.json`. Optional browser tool covers ten viewport/height pairs and Chromium or WebKit (`--engine webkit`); separately install trusted Playwright/browser. Static checks are not visual or real-device verification.
