@@ -1,4 +1,4 @@
-# Web Design Intelligence v0.2.0
+# Web Design Intelligence v0.3.0
 
 A provider-neutral design workflow and executable static prototype engine for websites that feel deliberately designed. Share this repository link and your business document with an assistant that can read both. No special prompt is required by the intended workflow, but host capabilities differ.
 
@@ -26,7 +26,10 @@ Use precision or market instead of editorial for a different composition. Render
 
 Optional browser verification (install Playwright/Chromium separately from trusted sources): `python3 tools/browser_check.py preview.html --output report`. For system Chromium, add `--chromium /path/to/chromium`. For self-contained pages when file navigation is blocked, add `--inline` (relative/external assets will not load). Use only trusted local HTML. Inspect screenshots yourself; this does not run axe/Lighthouse.
 
+## Imported design references
+Selected licensed upstream documents are now stored directly inside [vendor/](vendor/README.md), with original attribution and license files. [Routing guide](references/UPSTREAM-ROUTING.md) explains when to consult each source. The strict clean-design profile overrides conflicting upstream suggestions. These snapshots are not installed plugins or runnable upstream engines.
+
 ## Start here
 [SKILL.md](SKILL.md) · [AI.md](AI.md) · [Upstream review](research/UPSTREAM.md) · [Integration plan](references/INTEGRATIONS.md) · [Benchmark protocol](benchmarks/PROTOCOL.md) · [Initial results](benchmarks/RESULTS.md)
 
-No upstream code copied. No complete license or source audit claimed. No comparison proving superiority. Actual code tests, browser checks and human evaluation are separate gates.
+Selected upstream documentation imported with applicable licenses; no upstream executable code or assets bundled. No complete license or source audit claimed. No comparison proving superiority. Actual code tests, browser checks and human evaluation are separate gates.

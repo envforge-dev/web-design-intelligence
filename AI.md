@@ -2,7 +2,7 @@
 name: web-design-intelligence
 description: Design or improve websites from a business brief, existing site or source code; use original art direction, executable layout prototypes and real visual verification.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Web Design Intelligence
@@ -19,6 +19,10 @@ Default to the following explicit restrictions for new builds and redesigns, unl
 - No decorative grid/dot backgrounds.
 - No generic AI-style copy, fabricated facts, fake testimonials, invented metrics or placeholder claims. Prefer actual client-provided text, or concise factual copy grounded in verified brief details, marked for client approval when newly drafted. No claim that an automated tool can determine AI authorship.
 Run the strict audit before delivery; known matched patterns are blocking errors. Inspect the real rendered site at mobile and desktop widths for patterns the static scanner cannot see. External stylesheets, CSS variables, runtime markup, visually disguised cards, relevance of icons and copy provenance need manual/browser inspection. Never claim guaranteed visual compliance solely from a passing static check. Preserve functional behavior, accessibility and existing content on redesign.
+
+
+## Licensed upstream design references
+Consult [the reference routing guide](references/UPSTREAM-ROUTING.md) when local repository access is available. Hallmark, Huashu Design, Anthropic frontend-design, Claude frontend-stack, Impeccable and Figma reference materials are available under vendor/. Use only relevant documents as references; the clean-design profile and explicit user constraints take precedence. No upstream installation or automatic execution. If the host can only read this single page, proceed with the original WDI workflow and disclose unavailable references.
 
 ## Workflow
 1. Develop three contrasting art directions based on subject matter, content hierarchy and audience. Explicitly justify composition, typography, palette, imagery and interaction. Avoid repeating one aesthetic across industries. Reference professional work without copying brands or assets.

@@ -1,0 +1,51 @@
+[
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/references/direction.md",
+    "dest": "vendor/hallmark/references/direction.md",
+    "sha": "b7fc330d79b93fb35e63979da14438057b63da3e"
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/references/layout.md",
+    "dest": "vendor/hallmark/references/layout.md",
+    "sha": "be588beff9e5f610db86c4f5ca7ff4d60df897e6"
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/references/craft.md",
+    "dest": "vendor/hallmark/references/craft.md",
+    "sha": "8f7d1101b33845302b5a3b9015752166df1c54a2"
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/references/imagery.md",
+    "dest": "vendor/hallmark/references/imagery.md",
+    "sha": "17a0ece00d175dbda53be29d148b5cac8b9c0e13"
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/references/responsive.md",
+    "dest": "vendor/hallmark/references/responsive.md",
+    "sha": "c23bfed559303730ff7f8ce9e375e16c1ae3d4e1"
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/references/review-finish.md",
+    "dest": "vendor/hallmark/references/review-finish.md",
+    "sha": "00941b18b9d741c49edd530e20f87e37ed8ac296"
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/references/brand-truth.md",
+    "dest": "vendor/hallmark/references/brand-truth.md",
+    "sha": "5f0f5dd0c40de9e599897fa08d052c7987fca502"
+  }
+]

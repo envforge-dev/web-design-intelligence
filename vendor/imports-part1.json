@@ -1,0 +1,51 @@
+[
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/LICENSE",
+    "dest": "vendor/hallmark/LICENSE",
+    "sha": "f4bfc53d8d773d3b10d95c2d58a5773dd4e2f3aa"
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "path": "skills/hallmark/SKILL.md",
+    "dest": "vendor/hallmark/SKILL.md",
+    "sha": "d27771723e827baa5e2b34d01492783a42df9174"
+  },
+  {
+    "repo": "alchaincyf/huashu-design",
+    "ref": "master",
+    "path": "LICENSE",
+    "dest": "vendor/huashu-design/LICENSE",
+    "sha": "ed67368a2a79ed7be97b2a4852330cdac5b8b12a"
+  },
+  {
+    "repo": "alchaincyf/huashu-design",
+    "ref": "master",
+    "path": "SKILL.md",
+    "dest": "vendor/huashu-design/SKILL.md",
+    "sha": "236a40a455dccc4f36228955a76279fed187cb6e"
+  },
+  {
+    "repo": "alchaincyf/huashu-design",
+    "ref": "master",
+    "path": "references/typography.md",
+    "dest": "vendor/huashu-design/references/typography.md",
+    "sha": "faa867f82929658b925b847596d07371de695117"
+  },
+  {
+    "repo": "alchaincyf/huashu-design",
+    "ref": "master",
+    "path": "references/directions.md",
+    "dest": "vendor/huashu-design/references/directions.md",
+    "sha": "34bee35edd740e738b1bde066d2fa6dfb39dc156"
+  },
+  {
+    "repo": "alchaincyf/huashu-design",
+    "ref": "master",
+    "path": "references/critique-guide.md",
+    "dest": "vendor/huashu-design/references/critique-guide.md",
+    "sha": "25b2c761686b922904d99a3f397c6103448c2f03"
+  }
+]

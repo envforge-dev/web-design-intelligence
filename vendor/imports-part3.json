@@ -1,0 +1,51 @@
+[
+  {
+    "repo": "anthropics/skills",
+    "ref": "main",
+    "path": "skills/frontend-design/LICENSE.txt",
+    "dest": "vendor/anthropic-frontend-design/LICENSE.txt",
+    "sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+  },
+  {
+    "repo": "anthropics/skills",
+    "ref": "main",
+    "path": "skills/frontend-design/SKILL.md",
+    "dest": "vendor/anthropic-frontend-design/SKILL.md",
+    "sha": "a5333457c414d20d625f307df945842c0952ecc3"
+  },
+  {
+    "repo": "JaimeJunr/claude-code-frontend-skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/claude-code-frontend-skills/LICENSE",
+    "sha": "562ec02ce1a56432eb3757805475141db7a16d4f"
+  },
+  {
+    "repo": "JaimeJunr/claude-code-frontend-skills",
+    "ref": "main",
+    "path": "plugins/frontend-stack/agents/design-director.md",
+    "dest": "vendor/claude-code-frontend-skills/plugins/frontend-stack/agents/design-director.md",
+    "sha": "9d3e35fa73de2bfd06a66d4338381b8f47321368"
+  },
+  {
+    "repo": "JaimeJunr/claude-code-frontend-skills",
+    "ref": "main",
+    "path": "plugins/frontend-stack/agents/ui-reviewer.md",
+    "dest": "vendor/claude-code-frontend-skills/plugins/frontend-stack/agents/ui-reviewer.md",
+    "sha": "a275c5fd98613d8ff6289317373853f6ba6fc521"
+  },
+  {
+    "repo": "figma/community-resources",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/figma-community-resources/LICENSE",
+    "sha": "5fa51512abc3132b748463379f181d5e26b33083"
+  },
+  {
+    "repo": "figma/community-resources",
+    "ref": "main",
+    "path": "agent_skills/README.md",
+    "dest": "vendor/figma-community-resources/agent_skills/README.md",
+    "sha": "fe491e7c2f316e95dc4dc2bc922c6e3848ed4e8b"
+  }
+]

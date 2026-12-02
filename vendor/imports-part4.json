@@ -1,0 +1,51 @@
+[
+  {
+    "repo": "pbakaus/impeccable",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/impeccable/LICENSE",
+    "sha": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9"
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "ref": "main",
+    "path": "NOTICE.md",
+    "dest": "vendor/impeccable/NOTICE.md",
+    "sha": "03538a22d990f52223c976eba9d80dc1ff9e422f"
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "ref": "main",
+    "path": "skill/reference/critique-rubric.md",
+    "dest": "vendor/impeccable/skill/reference/critique-rubric.md",
+    "sha": "525c60a3ba8b3edbcbcf1fb0de1104eb8168d2cf"
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "ref": "main",
+    "path": "skill/reference/layout.md",
+    "dest": "vendor/impeccable/skill/reference/layout.md",
+    "sha": "4b9eadcb10bbcf3e4d8de84ebd0d86d90e804d4b"
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "ref": "main",
+    "path": "skill/reference/typeset.md",
+    "dest": "vendor/impeccable/skill/reference/typeset.md",
+    "sha": "ddd7d6d08f316008b7065e164b0da42bd32862c7"
+  },
+  {
+    "repo": "JaimeJunr/claude-code-frontend-skills",
+    "ref": "main",
+    "path": "plugins/frontend-stack/skills/frontend-stack/SKILL.md",
+    "dest": "vendor/claude-code-frontend-skills/plugins/frontend-stack/skills/frontend-stack/SKILL.md",
+    "sha": "51b8e85f4ca1c6f00a9539459f687319d3adde0c"
+  },
+  {
+    "repo": "alchaincyf/huashu-design",
+    "ref": "master",
+    "path": "references/design-styles.md",
+    "dest": "vendor/huashu-design/references/design-styles.md",
+    "sha": "c9f3e8d4a1b8611c2ff1d36328352aef53e505cc"
+  }
+]
