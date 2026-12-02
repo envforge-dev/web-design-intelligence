@@ -1,0 +1,93 @@
+[
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/ui-ux-pro-max/LICENSE",
+    "sha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "ref": "main",
+    "path": ".claude/skills/design/SKILL.md",
+    "dest": "vendor/ui-ux-pro-max/.claude/skills/design/SKILL.md",
+    "sha": "56d809dd879986f505c6ee98d69860bdeb955faf"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "ref": "main",
+    "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+    "dest": "vendor/ui-ux-pro-max/.claude/skills/ui-ux-pro-max/SKILL.md",
+    "sha": "64366d50b96911a3d9f29d898371fa4b29d28c3e"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/taste-skill/LICENSE",
+    "sha": "48a2f6640b81ff8eca9ce7f6a96337692713ef5b"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "ref": "main",
+    "path": "skills/taste-skill/SKILL.md",
+    "dest": "vendor/taste-skill/skills/taste-skill/SKILL.md",
+    "sha": "7dc7a9fed097364515581a28ec45ef955620eede"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "ref": "main",
+    "path": "skills/taste-skill/references/photos.md",
+    "dest": "vendor/taste-skill/skills/taste-skill/references/photos.md",
+    "sha": "5e8e3bedce8b2afddea88a637847b79260f47150"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "ref": "main",
+    "path": "skills/taste-skill/references/layout-v4.md",
+    "dest": "vendor/taste-skill/skills/taste-skill/references/layout-v4.md",
+    "sha": "a25f13b6fd5ce2ebe1ddc4d8d9b8b2a932adf257"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "ref": "main",
+    "path": "skills/taste-skill/references/copy.md",
+    "dest": "vendor/taste-skill/skills/taste-skill/references/copy.md",
+    "sha": "e6321d861559951f5cf95218de38b1f8c48da7c8"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "ref": "main",
+    "path": "skills/taste-skill/references/gate.md",
+    "dest": "vendor/taste-skill/skills/taste-skill/references/gate.md",
+    "sha": "ed904187f752f76040e778100ac7da50fbd90bb9"
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/emil-design/LICENSE",
+    "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b"
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "ref": "main",
+    "path": "skills/learn-taste/SKILL.md",
+    "dest": "vendor/emil-design/skills/learn-taste/SKILL.md",
+    "sha": "9ea9da36bf557e063723df8641ce6b56594170d4"
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "ref": "main",
+    "path": "skills/emil-design-eng/SKILL.md",
+    "dest": "vendor/emil-design/skills/emil-design-eng/SKILL.md",
+    "sha": "5155a4bf33e99028645dbdad4c049a3d209b1f21"
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "ref": "main",
+    "path": "skills/animation-performance/SKILL.md",
+    "dest": "vendor/emil-design/skills/animation-performance/SKILL.md",
+    "sha": "c7dd441dde8d597c877e851ed9f9601249351591"
+  }
+]

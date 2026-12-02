@@ -12,3 +12,6 @@ These are selected original upstream documents and their applicable license file
 | [Figma community resources](https://github.com/figma/community-resources) | MIT for repository content | Agent skills README resource index only; linked third-party tools/assets not imported |
 
 Imported on 2026-12-02 via GitHub connector. Exact source paths, observed branch and source Git blob IDs recorded in imports-part1.json through imports-part4.json. Branch names can move; blob IDs identify retrieved content. No external image/font/assets, install hooks, executable packages, complete engines or other plugins are included. License file and notice preserved for each selected source; full transitive or external asset licensing not assessed. Original WDI source license remains pending owner decision.
+
+## v0.5 additions
+Eight additional MIT-licensed upstream projects are represented by selected documents and applicable licenses. Source paths, branch and exact Git blob IDs are in imports-part5.json and imports-part6.json. No upstream runtime, full design database, brand assets or fonts are bundled. Awesome DESIGN.md is an index only. Total 14 upstream projects represented. Do not automatically execute embedded commands.

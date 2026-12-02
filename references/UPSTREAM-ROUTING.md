@@ -15,3 +15,17 @@ Our clean-design profile is mandatory unless the user expressly overrides it. Im
 Select only the relevant references, then establish three contrasting directions. Never copy a branded page or third-party images. Treat style examples as creative material, not permission to override the user's aesthetic constraints. No purple gradients, decorative gradients, pill badges, fake windows, generic icons, card layouts, floating animations, decorative background grids or generic marketing copy. Use real, approved content and functional accessible UI. Run the existing WDI static audit and inspect rendered screenshots before claiming compliance. Do not claim independent reviewer execution unless separate execution occurred.
 
 All upstream runtime scripts and assets remain outside this import. Imported references do not automatically make WDI more creative. Evaluate with real briefs and rendered comparisons.
+
+## Additional design references (v0.5)
+| Source | Local reading | Use |
+|---|---|---|
+| UI/UX Pro Max | [design skill](../vendor/ui-ux-pro-max/.claude/skills/design/SKILL.md) | Systematic design decisions |
+| Taste Skill | [layout](../vendor/taste-skill/skills/taste-skill/references/layout-v4.md), [photos](../vendor/taste-skill/skills/taste-skill/references/photos.md), [copy](../vendor/taste-skill/skills/taste-skill/references/copy.md), [gate](../vendor/taste-skill/skills/taste-skill/references/gate.md) | Composition, real imagery and quality checks |
+| Emil Kowalski | [learn taste](../vendor/emil-design/skills/learn-taste/SKILL.md), [design engineering](../vendor/emil-design/skills/emil-design-eng/SKILL.md) | Craft and interaction polish |
+| Meng To | [creative websites](../vendor/mengto-skills/agent-skills/web-design/build-awwwards-quality-sites/SKILL.md), [product showcase](../vendor/mengto-skills/agent-skills/web-design/painted-product-showcase/SKILL.md) | Strong product presence and creative compositions |
+| Designer Skills | [hierarchy](../vendor/designer-skills/ui-design/skills/visual-hierarchy/SKILL.md), [composition critique](../vendor/designer-skills/visual-critique/skills/critique-composition/SKILL.md) | Visual hierarchy and critique |
+| Elaya | [landing page design](../vendor/elaya-design/skills/landing-page-design/SKILL.md) | Landing-page composition |
+| Sharp Design | [Atelier](../vendor/sharp-design/Atelier/atelier-skill/SKILL.md) | Editorial restraint |
+| Awesome DESIGN.md | [index](../vendor/awesome-design-md/README.md) | Design-system discovery; linked assets and brand rights not imported |
+
+Read only task-relevant material, avoid copying exact branded sites or executing vendor commands. These references may recommend patterns prohibited by WDI; explicit user requirements take precedence.

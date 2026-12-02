@@ -1,0 +1,100 @@
+[
+  {
+    "repo": "MengTo/Skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/mengto-skills/LICENSE",
+    "sha": "b3a5f823a69b4b010f92930ac09e8a776daf65c6"
+  },
+  {
+    "repo": "MengTo/Skills",
+    "ref": "main",
+    "path": "agent-skills/web-design/build-awwwards-quality-sites/SKILL.md",
+    "dest": "vendor/mengto-skills/agent-skills/web-design/build-awwwards-quality-sites/SKILL.md",
+    "sha": "cdf06063574a31b9f7b1b39673a5eff866d931dc"
+  },
+  {
+    "repo": "MengTo/Skills",
+    "ref": "main",
+    "path": "agent-skills/web-design/painted-product-showcase/SKILL.md",
+    "dest": "vendor/mengto-skills/agent-skills/web-design/painted-product-showcase/SKILL.md",
+    "sha": "6146f31cd697470bd28c9e71efb0d9cc7a7c1911"
+  },
+  {
+    "repo": "MengTo/Skills",
+    "ref": "main",
+    "path": "agent-skills/web-design/light-mode-paper-technical/SKILL.md",
+    "dest": "vendor/mengto-skills/agent-skills/web-design/light-mode-paper-technical/SKILL.md",
+    "sha": "97ae8257385b0b6346b511cd68f05e01bec51573"
+  },
+  {
+    "repo": "Owl-Listener/designer-skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/designer-skills/LICENSE",
+    "sha": "2f3f2b283f2116cf6927b85262269a1960bbff8a"
+  },
+  {
+    "repo": "Owl-Listener/designer-skills",
+    "ref": "main",
+    "path": "ui-design/skills/visual-hierarchy/SKILL.md",
+    "dest": "vendor/designer-skills/ui-design/skills/visual-hierarchy/SKILL.md",
+    "sha": "a1c7d95c9731a7f5c2ea1358f39095309fd66944"
+  },
+  {
+    "repo": "Owl-Listener/designer-skills",
+    "ref": "main",
+    "path": "visual-critique/skills/critique-composition/SKILL.md",
+    "dest": "vendor/designer-skills/visual-critique/skills/critique-composition/SKILL.md",
+    "sha": "897db579a8f7fd2ff70dbbdf4fd19bad52cadaf7"
+  },
+  {
+    "repo": "Owl-Listener/designer-skills",
+    "ref": "main",
+    "path": "visual-critique/skills/critique-information-density/SKILL.md",
+    "dest": "vendor/designer-skills/visual-critique/skills/critique-information-density/SKILL.md",
+    "sha": "d9f3129974a011ec6f09fa898173f2ef9da1feca"
+  },
+  {
+    "repo": "elayadesign/ai-design-skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/elaya-design/LICENSE",
+    "sha": "9ff21c8c5b2e713c357d3e15e641172a211eac21"
+  },
+  {
+    "repo": "elayadesign/ai-design-skills",
+    "ref": "main",
+    "path": "skills/landing-page-design/SKILL.md",
+    "dest": "vendor/elaya-design/skills/landing-page-design/SKILL.md",
+    "sha": "519a6f2cd6c942c2fb36a906b8ef7d11f78ba6d1"
+  },
+  {
+    "repo": "ostaver/Sharp-design",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/sharp-design/LICENSE",
+    "sha": "2d8623c6fc86d9dcd4906a9cc402263d22431fcc"
+  },
+  {
+    "repo": "ostaver/Sharp-design",
+    "ref": "main",
+    "path": "Atelier/atelier-skill/SKILL.md",
+    "dest": "vendor/sharp-design/Atelier/atelier-skill/SKILL.md",
+    "sha": "15f71cf649a8a1610b759deae97f8798defe4f9d"
+  },
+  {
+    "repo": "VoltAgent/awesome-design-md",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/awesome-design-md/LICENSE",
+    "sha": "5cea5d78a41df83eafe1fb9fc0710675a5b7acf6"
+  },
+  {
+    "repo": "VoltAgent/awesome-design-md",
+    "ref": "main",
+    "path": "README.md",
+    "dest": "vendor/awesome-design-md/README.md",
+    "sha": "dbaa687886f117cc665a08502ead71099af783ae"
+  }
+]

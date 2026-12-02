@@ -1,0 +1,41 @@
+{
+  "productSite": true,
+  "candidates": [
+    {
+      "id": "a",
+      "composition": "Product photograph beside headline",
+      "headline": "Water filtration equipment",
+      "primaryVisual": "Actual installed product",
+      "visualSource": "Client approved file",
+      "primaryAction": "Discuss installation",
+      "evidence": "Approved specification sheet",
+      "mobilePlan": "Product photograph below headline",
+      "visualKind": "photo",
+      "assetStatus": "approved"
+    },
+    {
+      "id": "b",
+      "composition": "Full width installation photo",
+      "headline": "Equipment for home kitchens",
+      "primaryVisual": "Actual kitchen installation",
+      "visualSource": "Client approved photograph",
+      "primaryAction": "Request details",
+      "evidence": "Installation documentation",
+      "mobilePlan": "Image under headline",
+      "visualKind": "photo",
+      "assetStatus": "approved"
+    },
+    {
+      "id": "c",
+      "composition": "Abstract rings",
+      "headline": "Clean water",
+      "primaryVisual": "Water droplet symbol",
+      "visualSource": "Original SVG",
+      "primaryAction": "Contact",
+      "evidence": "None",
+      "mobilePlan": "Icon below title",
+      "visualKind": "abstract",
+      "assetStatus": "approved"
+    }
+  ]
+}

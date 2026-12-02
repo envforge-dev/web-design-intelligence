@@ -309,3 +309,35 @@ function productRender(brief){
 }
 
 export { artDirection, releaseAudit, productRender };
+
+function conceptReview(input){
+ if(!input||!Array.isArray(input.candidates)||input.candidates.length!==3||typeof input.productSite!=="boolean")throw Error("Provide exactly three candidates and explicit productSite boolean");
+ const keys=["composition","headline","primaryVisual","visualSource","primaryAction","evidence","mobilePlan"];
+ const seen=new Set();
+ const results=input.candidates.map(c=>{
+  if(!c||typeof c.id!=="string"||!c.id.trim()||seen.has(c.id))throw Error("Candidate IDs must be unique");
+  seen.add(c.id);
+  for(const k of keys)if(typeof c[k]!=="string"||!c[k].trim())throw Error("Missing "+k+" for "+c.id);
+  if(!["photo","approved-render","real-screenshot","technical-diagram","typography","abstract","missing"].includes(c.visualKind))throw Error("Unknown visualKind");
+  if(!["approved","unverified","missing"].includes(c.assetStatus))throw Error("Explicit assetStatus required");
+  const problems=[];
+  if(input.productSite&&!["photo","approved-render","technical-diagram"].includes(c.visualKind))problems.push("PRODUCT_NOT_SHOWN");
+  if(c.assetStatus!=="approved")problems.push("ASSET_NOT_APPROVED");
+  if(input.productSite&&c.visualKind==="technical-diagram")problems.push("NEEDS_ACTUAL_PRODUCT_VIEW");
+  if(c.visualKind==="missing"||c.visualKind==="abstract")problems.push("WEAK_HERO_SUBJECT");
+  if(c.headline.trim().split(/\s+/).length>14)problems.push("LONG_HEADLINE_REVIEW");
+  return {id:c.id,problems,eligible:!problems.length};
+ });
+ const normalize=s=>s.toLowerCase().replace(/\s+/g," ").trim();
+ const distinct=new Set(input.candidates.map(c=>normalize(c.composition))).size===3;
+ return {results,distinctCompositionDescriptions:distinct,status:distinct&&results.some(r=>r.eligible)?"CANDIDATE_FOR_VISUAL_REVIEW":"REVISE",scope:"Checks declared plans and asset status, not visual appearance, asset authenticity or aesthetic quality. Render and compare actual screenshots before choosing; verify claims and asset rights independently."};
+}
+
+function heroComposition(brief,mode){
+ if(!["product","product-gallery","product-catalogue"].includes(mode))throw Error("Unknown product composition");
+ const page=productRender(brief);
+ if(mode==="product")return page;
+ const css=mode==="product-gallery"?`.hero{display:flex;flex-direction:column;align-items:stretch;gap:24px;padding-block:40px 64px}.hero>div:first-child{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:end;gap:20px}.hero h1{grid-row:span 2;max-width:19ch;margin:0}.hero p{margin:0}.hero .cta{justify-self:start}.hero figure{background:#e5ecef}.hero img{max-height:580px;object-fit:contain}.hero .asset-note{min-height:280px}@media(max-width:760px){.hero>div:first-child{display:block}.hero h1,.hero p{margin-bottom:20px}}`:`.hero{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;padding-block:56px}.hero figure,.hero .asset-note{grid-column:1;grid-row:1}.hero>div:first-child{grid-column:2;grid-row:1}.hero h1{font-size:clamp(2.3rem,4vw,4rem);max-width:18ch}.detail-row{grid-template-columns:44px minmax(0,2fr) minmax(0,3fr)}@media(max-width:760px){.hero{grid-template-columns:1fr;gap:24px}.hero figure,.hero .asset-note,.hero>div:first-child{grid-column:1;grid-row:auto}.hero>div:first-child{order:-1}.detail-row{grid-template-columns:36px 1fr}}`;
+ return page.replace("</style>",css+"</style>");
+}
+export {conceptReview,heroComposition};

@@ -23,3 +23,6 @@ jobs:
           node wdi.mjs launch-audit /tmp/wdi-product.html
           status=$?
           test "$status" -eq 1
+      - run: node wdi.mjs concept-review examples/concepts.json
+      - run: node wdi.mjs render examples/product-brief.json product-gallery /tmp/wdi-gallery.html
+      - run: node wdi.mjs audit /tmp/wdi-gallery.html
