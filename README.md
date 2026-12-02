@@ -26,3 +26,5 @@ Selected licensed upstream documents are now stored directly inside [vendor/](ve
 [SKILL.md](SKILL.md) · [AI.md](AI.md) · [Upstream review](research/UPSTREAM.md) · [Integration plan](references/INTEGRATIONS.md) · [Benchmark protocol](benchmarks/PROTOCOL.md) · [Initial results](benchmarks/RESULTS.md)
 
 Selected upstream documentation imported with applicable licenses; no upstream executable code or assets bundled. No complete license or source audit claimed. No comparison proving superiority. Actual code tests, browser checks and human evaluation are separate gates.
+
+**Owner decision required:** choose MIT or Apache-2.0 for original WDI. See [NOTICE.md](NOTICE.md) for the independent vendored notice inventory. Blind human-design comparison: **NOT RUN**.
