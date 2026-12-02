@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {plan,render,audit} from '../src/design.mjs';
+const sample={"name":"Fieldwork Studio","offer":"Thoughtful spaces for everyday life","audience":"Architecture and interior design for homeowners and small businesses.","goal":"Discuss your project","contact":"mailto:studio@example.org","sections":[{"title":"Residential design","body":"Plans and interiors for homes, from the first sketch to material selection."},{"title":"Small commercial spaces","body":"Practical layouts for independent shops and workplaces."},{"title":"Design consultations","body":"A focused discussion of layout, materials and project priorities."}]};
+test('directions',()=>assert.equal(new Set(plan(sample).map(x=>x.layout)).size,3));
+test('contrast',()=>assert.ok(plan(sample).every(x=>x.textContrast>=4.5&&x.actionContrast>=4.5)));
+test('static gates',()=>assert.ok(plan(sample).every(x=>audit(render(sample,x.id)).errors===0)));
+test('escaping',()=>{const h=render({...sample,name:'<script>alert(1)</script>'},'editorial');assert.ok(h.includes('&lt;script&gt;'));assert.ok(!h.includes('<script>'));});
+test('contact scheme',()=>assert.throws(()=>render({...sample,contact:'javascript:alert(1)'},'editorial')));
+test('brief',()=>assert.throws(()=>plan({...sample,sections:[]})));
+test('broken fixture',()=>assert.ok(audit("<html><img src='x'><a href='#'>x</a></html>").errors>=3));
+test('unique HTML',()=>assert.equal(new Set(plan(sample).map(x=>render(sample,x.id))).size,3));
+test('no external assets or fake metrics',()=>assert.ok(!/<script|<img|https:\/\//.test(render(sample,'precision'))&&!render(sample,'precision').includes('99.9%')));

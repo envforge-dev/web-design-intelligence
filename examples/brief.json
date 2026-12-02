@@ -1,0 +1,21 @@
+{
+  "name": "Fieldwork Studio",
+  "offer": "Thoughtful spaces for everyday life",
+  "audience": "Architecture and interior design for homeowners and small businesses.",
+  "goal": "Discuss your project",
+  "contact": "mailto:studio@example.org",
+  "sections": [
+    {
+      "title": "Residential design",
+      "body": "Plans and interiors for homes, from the first sketch to material selection."
+    },
+    {
+      "title": "Small commercial spaces",
+      "body": "Practical layouts for independent shops and workplaces."
+    },
+    {
+      "title": "Design consultations",
+      "body": "A focused discussion of layout, materials and project priorities."
+    }
+  ]
+}

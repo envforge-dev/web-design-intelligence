@@ -1,0 +1,6 @@
+# Web Design Intelligence
+
+> Original design workflow and static prototype engine.
+
+- https://raw.githubusercontent.com/envforge-dev/web-design-intelligence/main/AI.md
+- https://github.com/envforge-dev/web-design-intelligence/archive/refs/heads/main.zip
