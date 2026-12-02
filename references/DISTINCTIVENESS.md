@@ -13,3 +13,5 @@ Required before delivery. All seven items are critical. Record one row per item 
 | List every place where placeholder or generic copy remains. | Quote each location; if none, list the reviewed sections and representative quotes. |
 
 Run `node wdi.mjs distinct page.html` for mechanical signals only. A flag is a review prompt; a clean scan is not a visual or taste judgment, quality proof or authorship detector. It cannot see computed CSS, actual visual hierarchy, runtime DOM, imagery, factual provenance, habitual three-part rhetoric or whether a pattern genuinely serves the content. Record reasons for legitimate repetition instead of changing layout just to evade flags.
+
+The CLI returns exit 0 for a completed advisory scan (including findings); malformed input or unreadable files exit nonzero. It flags two or more adjacent label/heading pairs and three or more identical section element trees; these are review thresholds, not prohibitions on useful repetition. It does not parse a browser DOM or computed styles. Use the checklist to resolve the remaining questions.
