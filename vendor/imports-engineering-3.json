@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "addyosmani/agent-skills",
+    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "path": "LICENSE",
+    "dest": "vendor/addy-agent-skills/LICENSE",
+    "sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+    "license": "MIT"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "path": "skills/browser-testing-with-devtools/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/browser-testing-with-devtools/SKILL.md",
+    "sha": "ca0044e859e5637c33250dbba1fc1a24540b7ad3",
+    "license": "MIT"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "path": "skills/accessibility-engineering/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/accessibility-engineering/SKILL.md",
+    "sha": "6ac467875c614a3354a4df1afa432ab02d4bc705",
+    "license": "MIT"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "path": "skills/performance-optimization/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/performance-optimization/SKILL.md",
+    "sha": "3059f41a1ebd30e09bb67c0a6ab38bf09ad2e32d",
+    "license": "MIT"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "path": "skills/code-review-and-quality/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/code-review-and-quality/SKILL.md",
+    "sha": "1c5ab78da82fc6965c0b57b295560327b19c6098",
+    "license": "MIT"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "path": "skills/frontend-ui-engineering/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/frontend-ui-engineering/SKILL.md",
+    "sha": "cdb6a19a02b75761dc535a16b3b741fb4bd2d1fb",
+    "license": "MIT"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "path": "skills/shipping-and-launch/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/shipping-and-launch/SKILL.md",
+    "sha": "0c277c1c70d9c98ddf461bb6f052c453d9c70dc7",
+    "license": "MIT"
+  }
+]

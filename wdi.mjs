@@ -3,6 +3,7 @@ import {dirname,resolve,relative,isAbsolute} from 'node:path';
 import {plan,render,audit,artDirection,releaseAudit,productRender,conceptReview,heroComposition} from './src/design.mjs';
 import {distinct} from './src/distinct.mjs';
 import {intake} from './src/intake.mjs';
+import {route,evidenceGate} from './src/engineering.mjs';
 function localAssetResolver(page){
  const root=realpathSync(dirname(resolve(page)));
  return src=>{try{
@@ -13,9 +14,11 @@ function localAssetResolver(page){
 }
 try{
  const [command,input,direction,output]=process.argv.slice(2);
- if(!input)throw Error("Usage: node wdi.mjs intake brief.json | plan brief.json | art brief.json | render brief.json product output.html | audit page.html | launch-audit page.html | distinct page.html");
+ if(!input)throw Error("Usage: node wdi.mjs intake brief.json | plan brief.json | art brief.json | render brief.json product output.html | audit page.html | launch-audit page.html | distinct page.html | route stage | gate report.json");
+ if(command==="route"){console.log(JSON.stringify(route(input),null,2));process.exit(0);}
  const raw=readFileSync(input,"utf8");
  if(command==="intake"){const result=intake(JSON.parse(raw),localAssetResolver(input));console.log(JSON.stringify(result,null,2));if(result.criticalMissing)process.exitCode=1;}
+ else if(command==="gate"){const result=evidenceGate(JSON.parse(raw));console.log(JSON.stringify(result,null,2));if(result.blockers.length)process.exitCode=1;}
  else if(command==="distinct")console.log(JSON.stringify(distinct(raw),null,2));
  else if(command==="plan")console.log(JSON.stringify(plan(JSON.parse(raw)),null,2));
  else if(command==="concept-review")console.log(JSON.stringify(conceptReview(JSON.parse(raw)),null,2));

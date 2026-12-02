@@ -1,0 +1,82 @@
+[
+  {
+    "repo": "affaan-m/ECC",
+    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "path": "LICENSE",
+    "dest": "vendor/ecc/LICENSE",
+    "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+    "license": "MIT"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "path": "skills/frontend-design-direction/SKILL.md",
+    "dest": "vendor/ecc/skills/frontend-design-direction/SKILL.md",
+    "sha": "6139c73ec7de85b33d62f121cb263f95dfd69f8c",
+    "license": "MIT"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "path": "skills/browser-qa/SKILL.md",
+    "dest": "vendor/ecc/skills/browser-qa/SKILL.md",
+    "sha": "9ecd7fd81419ecd833cecba1f74f3c2278d366a6",
+    "license": "MIT"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "path": "skills/production-audit/SKILL.md",
+    "dest": "vendor/ecc/skills/production-audit/SKILL.md",
+    "sha": "a6d92fa5e91928f2da69c40228a684ce45e3b019",
+    "license": "MIT"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "path": "skills/security-review/SKILL.md",
+    "dest": "vendor/ecc/skills/security-review/SKILL.md",
+    "sha": "5331996fcfd853e883962f76771a665549c2cdf3",
+    "license": "MIT"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "path": "skills/seo/SKILL.md",
+    "dest": "vendor/ecc/skills/seo/SKILL.md",
+    "sha": "a4032a5b5a98c4b09eabf4e4f8971ed664887496",
+    "license": "MIT"
+  },
+  {
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "commit": "b3b6915e897d44f2721144ba325d317938eb8cc0",
+    "path": "LICENSE",
+    "dest": "vendor/awesome-llm-apps/LICENSE",
+    "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "license": "Apache-2.0"
+  },
+  {
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "commit": "b3b6915e897d44f2721144ba325d317938eb8cc0",
+    "path": "agent_skills/scope-creep-detector/SKILL.md",
+    "dest": "vendor/awesome-llm-apps/agent_skills/scope-creep-detector/SKILL.md",
+    "sha": "302718a69b41bee9abd2c1dc09585767c0de1b40",
+    "license": "Apache-2.0"
+  },
+  {
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "commit": "b3b6915e897d44f2721144ba325d317938eb8cc0",
+    "path": "agent_skills/dependency-doctor/SKILL.md",
+    "dest": "vendor/awesome-llm-apps/agent_skills/dependency-doctor/SKILL.md",
+    "sha": "8ade5c4e1b76abc536f5715060c2cd17d3b53e29",
+    "license": "Apache-2.0"
+  },
+  {
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "commit": "b3b6915e897d44f2721144ba325d317938eb8cc0",
+    "path": "agent_skills/first-reader/SKILL.md",
+    "dest": "vendor/awesome-llm-apps/agent_skills/first-reader/SKILL.md",
+    "sha": "e79d6bf5d40fb8c0ee1b61fba067cd5121a05049",
+    "license": "Apache-2.0"
+  }
+]

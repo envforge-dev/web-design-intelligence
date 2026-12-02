@@ -17,3 +17,6 @@ Imported on 2026-12-02 via GitHub connector. Exact source paths, observed branch
 Eight additional MIT-licensed upstream projects are represented by selected documents and applicable licenses. Source paths, branch and exact Git blob IDs are in imports-part5.json and imports-part6.json. No upstream runtime, full design database, brand assets or fonts are bundled. Awesome DESIGN.md is an index only. Total 14 upstream projects represented. Do not automatically execute embedded commands.
 
 See [NOTICE.md](../NOTICE.md#vendored-notices-to-preserve) for the exact notice-file inventory. Owner selection of MIT or Apache-2.0 for original WDI remains pending.
+
+## Engineering reference additions
+21 selected skill documents and five root licences from Superpowers, Matt Pocock Skills, ECC, Awesome LLM Apps and Addy Osmani Agent Skills. Pinned provenance: imports-engineering-1.json through -3.json. Reference-only; no upstream scripts, assets, installations or hooks enabled. See references/ENGINEERING-WORKFLOW.md for routing.

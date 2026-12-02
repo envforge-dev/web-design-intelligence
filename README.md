@@ -28,3 +28,6 @@ Selected licensed upstream documents are now stored directly inside [vendor/](ve
 Selected upstream documentation imported with applicable licenses; no upstream executable code or assets bundled. No complete license or source audit claimed. No comparison proving superiority. Actual code tests, browser checks and human evaluation are separate gates.
 
 **Owner decision required:** choose MIT or Apache-2.0 for original WDI. See [NOTICE.md](NOTICE.md) for the independent vendored notice inventory. Blind human-design comparison: **NOT RUN**.
+
+## Engineering intelligence addition
+21 selected skill documents from five additional upstream projects are pinned locally. Run `node wdi.mjs route browser` (or plan, design, copy, implement, debug, accessibility, performance, seo, security, review, launch). Run `node wdi.mjs gate examples/evidence-incomplete.json` for an intentionally blocked report. See [Engineering workflow](references/ENGINEERING-WORKFLOW.md). No upstream executable tools or installations are bundled. Evidence recording is not independent verification.

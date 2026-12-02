@@ -25,3 +25,11 @@ The repository tree contains the following standalone licence/notice files; pres
 - `vendor/ui-ux-pro-max/LICENSE`
 
 Preserve vendor/imports-part1.json through imports-part6.json and vendor/README.md as provenance records; do not strip upstream copyright headers or embedded notices from any imported file. This is a path inventory, not a complete licence compatibility or legal audit.
+
+## Additional engineering reference notices
+Preserve vendor/imports-engineering-1.json through -3.json and the following original upstream licence files. Only selected Markdown and licence files imported. File-level legal review remains pending.
+- `vendor/superpowers/LICENSE` (MIT)
+- `vendor/mattpocock-skills/LICENSE` (MIT)
+- `vendor/ecc/LICENSE` (MIT)
+- `vendor/awesome-llm-apps/LICENSE` (Apache-2.0)
+- `vendor/addy-agent-skills/LICENSE` (MIT)
