@@ -281,7 +281,7 @@ function releaseAudit(html, assetExists){
   if(typeof assetExists!=="function"){add("ASSET_NOT_CHECKED","Local image existence not checked","review");continue;}
   if(!assetExists(src))add("MISSING_IMAGE","Local image unavailable: "+src);
  }
- if(/\b(?:draft copy|prototype note|draft website|pending client approval|for client approval|placeholder (?:number|address)|replace before launch|connect a booking endpoint)\b/i.test(markup))add("DRAFT_CONTENT","Visible draft or placeholder text requires approval or removal");
+ if(/\b(?:draft copy|prototype note|draft website|pending client approval|for client approval|placeholder (?:number|address)|product photograph not supplied|replace before launch|connect a booking endpoint)\b/i.test(markup))add("DRAFT_CONTENT","Visible draft or placeholder text requires approval or removal");
  if(/(?:mailto:|@)[^"'<> \s]*\.example\b|@example\.(?:com|org|net)\b|tel:\+?1555\d+/i.test(markup))add("PLACEHOLDER_CONTACT","Placeholder email or telephone");
  if(/<form\b/i.test(markup)){
   if(/mailto:/i.test(html))add("MAILTO_FORM_REVIEW","Form may only open an email client; verify actual delivery before launch");
