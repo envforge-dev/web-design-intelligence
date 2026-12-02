@@ -9,6 +9,7 @@ def main():
     p.add_argument("html")
     p.add_argument("--output", default="browser-report")
     p.add_argument("--chromium", default=None)
+    p.add_argument("--inline", action="store_true", help="Render self-contained HTML without file navigation; external and relative assets blocked")
     a=p.parse_args()
     path=Path(a.html).resolve()
     if not path.is_file():
@@ -23,12 +24,15 @@ def main():
             page=context.new_page()
             errors=[]
             page.on("pageerror",lambda exc:errors.append(str(exc)))
-            page.route("**/*",lambda route:route.continue_() if route.request.url.startswith("file:") else route.abort())
-            page.goto(path.as_uri(),wait_until="load")
+            page.route("**/*",lambda route:route.continue_() if not a.inline and route.request.url.startswith("file:") else route.abort())
+            if a.inline:
+                page.set_content(path.read_text(encoding="utf-8"),wait_until="load")
+            else:
+                page.goto(path.as_uri(),wait_until="load")
             overflow=page.evaluate("document.documentElement.scrollWidth > innerWidth")
+            page.screenshot(path=str(out / f"{width}.png"),full_page=True)
             page.keyboard.press("Tab")
             focus=page.evaluate("document.activeElement.textContent.trim()")
-            page.screenshot(path=str(out / f"{width}.png"),full_page=True)
             reports.append(dict(width=width,overflow=overflow,first_focus=focus,errors=errors))
             context.close()
         browser.close()
