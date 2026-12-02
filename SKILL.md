@@ -2,11 +2,23 @@
 name: web-design-intelligence
 description: Design or improve websites from a business brief, existing site or source code; use original art direction, executable layout prototypes and real visual verification.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Web Design Intelligence
 A repository link with a business document can indicate a website-design request when intent is clear. Honor explicit intent. Read accessible content, identify real offer, primary user journey, conversion goal, brand assets and constraints. Ask only for genuinely missing requirements. For existing websites inventory routes, functionality, metadata, integrations, forms and analytics before changing anything; preserve them. Never deploy or send private data without authorization.
+
+## Mandatory clean-design profile
+Default to the following explicit restrictions for new builds and redesigns, unless the user expressly overrides a restriction. Do not reintroduce them under another name.
+- No purple gradients or decorative gradients: solid brand colors, intentional contrast, restrained surfaces.
+- No pill badges, ornamental chips or status capsules: plain text and clear, restrained controls.
+- No fake macOS/browser windows, traffic-light dots or invented dashboard frames: use the real product or user-supplied screenshots when available.
+- No generic decorative icon sets or icon bubbles: use meaningful content, licensed relevant imagery, and only necessary accessible functional icons.
+- No card-based landing-page sections, bento mosaics, repeated rounded feature boxes or floating panels: use open editorial sections, meaningful typography, columns, lists, dividers and real imagery. Functional CSS Grid is allowed; decorative background grids are not.
+- No floating, bobbing, pulsing or perpetual decorative animations: purposeful feedback only, reduced-motion support.
+- No decorative grid/dot backgrounds.
+- No generic AI-style copy, fabricated facts, fake testimonials, invented metrics or placeholder claims. Prefer actual client-provided text, or concise factual copy grounded in verified brief details, marked for client approval when newly drafted. No claim that an automated tool can determine AI authorship.
+Run the strict audit before delivery; known matched patterns are blocking errors. Inspect the real rendered site at mobile and desktop widths for patterns the static scanner cannot see. External stylesheets, CSS variables, runtime markup, visually disguised cards, relevance of icons and copy provenance need manual/browser inspection. Never claim guaranteed visual compliance solely from a passing static check. Preserve functional behavior, accessibility and existing content on redesign.
 
 ## Workflow
 1. Develop three contrasting art directions based on subject matter, content hierarchy and audience. Explicitly justify composition, typography, palette, imagery and interaction. Avoid repeating one aesthetic across industries. Reference professional work without copying brands or assets.
